@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pulse · Bybit</title><link rel="icon" href="data:,">
+<style>/*THEME*/</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#bef581"/><path d="M5 19h6l4-10 5 18 4-12 2 4h5" fill="none" stroke="#12211b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Pulse</div>
+<nav aria-label="Разделы">
+<button data-tab="home" class="selected"><svg><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>Обзор</button>
+<button data-tab="journal"><svg><path d="M5 3h14v18H5z M3 7h4 M3 12h4 M3 17h4 M10 8h6 M10 12h5"/></svg>Журнал</button>
+<button data-tab="rules"><svg><path d="M3 6h6m4 0h8M3 12h12m4 0h2M3 18h3m4 0h11 M9 4h4v4H9z M15 10h4v4h-4z M6 16h4v4H6z"/></svg>Стратегия</button>
+</nav>
+<div class="account"><strong>BYB<i>I</i>T</strong><span id="mode" class="badge">…</span></div>
+</div></header>
+<main class="wrap">
+<div class="headline"><div><h1 id="title">Обзор счёта</h1><div id="state" class="muted" role="status">Подключение…</div></div>
+<div class="clock"><span id="time"></span><button aria-label="Обновить данные" title="Обновить данные" id="sync"><svg><path d="M20 5v6h-6 M4 19v-6h6 M5 9a7.5 7.5 0 0 1 14-1l1 3 M4 13l1 3a7.5 7.5 0 0 0 14-1"/></svg></button></div></div>
+<div id="warning" hidden></div>
+<section id="home">
+<div class="metrics" id="metrics"></div>
+<div class="grid">
+<article class="chart">
+<div class="row"><div class="tools">
+<select id="pair" aria-label="Торговая пара"></select><span class="badge subtle">15 мин</span></div>
+<div class="segments" id="ranges"><button data-n="32">8 ч</button><button data-n="64" class="active">16 ч</button><button data-n="96">24 ч</button></div></div>
+<div class="legend" id="legend"></div>
+<div class="plot"><canvas aria-label="Свечной график, EMA50 и объёмы" id="plot"></canvas><div id="tooltip" hidden></div></div>
+<div class="chartfoot" id="levels"></div>
+</article>
+<aside id="position"></aside>
+</div>
+<div class="grid below"><article><div class="row"><h2>Последние сделки</h2><button class="link" data-go="journal">Весь журнал ↗</button></div><div id="recent" class="table"></div></article>
+<article><div class="row"><h2>Сканер рынка</h2><span class="tiny">Объём / 20</span></div><div id="scanner"></div></article></div>
+</section>
+<section id="journal" hidden><article><div class="row"><h2>Закрытые сделки</h2><div class="segments" id="filters"><button class="active" data-filter="all">Все</button><button data-filter="Buy">Лонг</button><button data-filter="Sell">Шорт</button></div></div>
+<div class="muted" id="summary"></div><div class="table" id="list"></div></article></section>
+<section id="rules" hidden></section>
+<footer><span>Pulse &nbsp; / &nbsp; M15 &nbsp; / &nbsp; USDT Perpetual</span><span>Управление через Telegram</span></footer>
+</main>
+<dialog id="detail"><div class="row"><h2 id="dtitle"></h2><button id="dismiss" aria-label="Закрыть">×</button></div>
+<div id="dtext"></div><div class="plot small"><canvas id="historyChart" aria-label="Свечи к моменту входа"></canvas></div><div id="dwhy"></div></dialog>
+<script>/*SCRIPT*/</script></body></html>
